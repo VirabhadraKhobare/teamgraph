@@ -1,0 +1,24 @@
+.app__nav {
+  padding: 18px 24px;
+  border-bottom: 1px solid var(--line);
+  background: var(--paper-raised);
+}
+
+.app__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 15px;
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.app__brand-mark {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--teal);
+  box-shadow: 0 0 0 4px var(--teal-soft);
+}

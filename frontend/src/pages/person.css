@@ -1,0 +1,127 @@
+.person-page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 24px 60px;
+}
+
+.person-page--centered {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+}
+
+.back-link {
+  display: inline-block;
+  font-size: 13px;
+  color: var(--ink-soft);
+  text-decoration: none;
+  margin-bottom: 20px;
+}
+
+.back-link:hover { color: var(--indigo); }
+
+.person-header {
+  margin-bottom: 32px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.person-header h1 {
+  font-size: 30px;
+}
+
+.person-header__meta {
+  color: var(--teal);
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.person-section {
+  margin-bottom: 36px;
+}
+
+.person-section h2 {
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.section-hint {
+  font-size: 13px;
+  color: var(--ink-soft);
+  margin: 0 0 14px;
+}
+
+.pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pill {
+  font-size: 12.5px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+}
+
+.pill--indigo {
+  background: var(--indigo-soft);
+  color: var(--indigo);
+}
+
+.pill--status-active { background: var(--teal-soft); color: var(--teal); }
+.pill--status-completed { background: #E5E5E0; color: var(--ink-soft); }
+.pill--status-planned { background: var(--amber-soft); color: var(--amber); }
+
+.home__grid-like {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 10px;
+}
+
+.path-search {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--paper-raised);
+  font-family: var(--font-body);
+  margin-bottom: 8px;
+}
+
+.path-search:focus { border-color: var(--indigo); }
+
+.path-candidates {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--paper-raised);
+}
+
+.path-candidates__item {
+  width: 100%;
+  text-align: left;
+  padding: 10px 14px;
+  background: none;
+  border: none;
+  border-bottom: 1px solid var(--line);
+  font-size: 13.5px;
+}
+
+.path-candidates li:last-child .path-candidates__item {
+  border-bottom: none;
+}
+
+.path-candidates__item:hover {
+  background: var(--indigo-soft);
+}
+
+.path-candidates__item .mono {
+  color: var(--ink-soft);
+  font-size: 12px;
+}

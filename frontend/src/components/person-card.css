@@ -1,0 +1,57 @@
+.person-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  background: var(--paper-raised);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  text-decoration: none;
+  color: var(--ink);
+  box-shadow: var(--shadow-card);
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.person-card:hover {
+  border-color: var(--indigo);
+  transform: translateY(-1px);
+}
+
+.person-card__avatar {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--indigo-soft);
+  color: var(--indigo);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.person-card__info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.person-card__name {
+  font-weight: 600;
+  font-size: 14.5px;
+}
+
+.person-card__meta {
+  font-size: 12.5px;
+  color: var(--ink-soft);
+}
+
+.person-card__subtitle {
+  font-size: 12px;
+  color: var(--teal);
+  font-family: var(--font-mono);
+  margin-top: 2px;
+}
